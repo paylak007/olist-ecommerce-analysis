@@ -37,19 +37,14 @@ End-to-end SQL analysis of the public Brazilian e-commerce dataset by Olist: dat
 
 ```
 load_data.py                  # loads the 9 CSV files into SQLite
-sql/
-  01_data_quality.sql
-  02_monthly_trend.sql
-  03_delivery_performance.sql
-  04_delivery_vs_reviews.sql
-  05_retention.sql
+olist_analysis.sql            # all queries: data quality, trend, delivery, reviews, retention
 ```
 
 ## How to reproduce
 
 1. Download the dataset from Kaggle and put the CSV files in the project folder.
 2. Run `python load_data.py` (needs pandas) to create `olist.db`.
-3. Open `olist.db` in DB Browser for SQLite and run the files in `sql/`.
+3. Open `olist.db` in DB Browser for SQLite and run the queries from `olist_analysis.sql` one by one.
 
 ## Author
 
